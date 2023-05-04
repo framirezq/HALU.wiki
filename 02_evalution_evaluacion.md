@@ -8,6 +8,37 @@ La evaluación implica la medición del impacto de las intervenciones de un dete
 
 Para llevar a cabo una evaluación efectiva, es necesario diseñar un plan de trabajo detallado que tenga en cuenta los objetivos de la evaluación, los métodos y herramientas de recopilación de datos, los roles y responsabilidades del equipo de evaluación, los plazos, los recursos necesarios y los mecanismos de rendición de cuentas.
 
+Evaluaciones
+
+El After Action Review (AAR) Revisión Posterior a la Acción
+
+El AAR es una evaluación sistemática y estructurada que se realiza después de una actividad, proyecto o evento, con el objetivo de identificar y analizar los éxitos, las lecciones aprendidas y las áreas de mejora. Esta herramienta se utiliza para identificar las fortalezas y debilidades de un equipo, y para mejorar el rendimiento y la capacidad de la organización en acciones futuras similares.
+
+Durante el AAR, se reúne al equipo involucrado en la actividad, incluyendo a los participantes, los líderes y los responsables de la toma de decisiones, y se realiza una serie de preguntas para analizar la actividad. Algunas de estas preguntas pueden incluir: ¿Cuáles fueron los objetivos de la actividad? ¿Se alcanzaron esos objetivos? ¿Cuáles fueron los principales desafíos y obstáculos encontrados? ¿Cómo se manejaron esos desafíos? ¿Qué se hizo bien y qué se podría mejorar en actividades futuras?
+
+Plan de trabajo (ARR)
+
+1 Identificar el objetivo del AAR: Antes de comenzar la revisión, es importante identificar el objetivo específico del AAR. ¿Qué se espera lograr con la revisión? ¿Cuál es el propósito? Es importante definir estos objetivos para guiar el proceso de revisión.
+
+2 Seleccione el equipo de revisión: Identificar quiénes serán los miembros del equipo de revisión. Se recomienda que este equipo esté compuesto por un facilitador y los miembros clave del equipo que trabajaron en el proyecto social.
+
+3 Definir las preguntas de revisión: El equipo de revisión debe definir las preguntas específicas que se discutirán durante el AAR. Algunas preguntas clave podrían incluir:
+
+¿Se lograron los objetivos del proyecto?
+¿Cuáles fueron los principales desafíos y obstáculos encontrados durante el proyecto?
+¿Cómo se manejaron esos desafíos?
+¿Qué se hizo bien y qué se podría mejorar en futuros proyectos?
+Programar la revisión: Identificar una fecha y hora para llevar a cabo la revisión, asegurándose de que estén disponibles todos los miembros del equipo de revisión.
+
+Realizar la revisión: Durante la revisión, el facilitador debe guiar al equipo en la discusión abierta y honesta de las preguntas definidas en el paso 3. Es importante fomentar la participación activa de todos los miembros del equipo y permitir que se compartan todas las perspectivas.
+
+4 Documentar los resultados: Registrar los resultados de la revisión, incluyendo las lecciones aprendidas, las fortalezas y debilidades identificadas y las áreas de mejora.
+
+5 Desarrollar un plan de acción: Utilizando los resultados de la revisión, desarrollar un plan de acción para abordar las áreas de mejora identificadas. Este plan debe ser específico, medible, alcanzable, relevante y con un plazo definido.
+
+6 Monitorear y evaluar la implementación del plan de acción: Una vez que se haya desarrollado el plan de acción, es importante monitorear y evaluar su implementación para asegurarse de que se estén realizando las mejoras necesarias.
+
+Evaluación de impacto 
 
 A continuación, se presenta un ejemplo de plan de trabajo para una evaluación de impacto de un proyecto de ayuda humanitaria en una comunidad vulnerable:
 
