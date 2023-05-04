@@ -4,6 +4,14 @@ El aprendizaje es un proceso continuo que implica recopilar y analizar datos sob
 
 trasversal a esto es importante fomentar una cultura de aprendizaje dentro de la organización, en la que se valoren y promuevan la reflexión, el análisis crítico y la mejora continua. Esto puede lograrse a través de la capacitación y el apoyo técnico para el personal, la creación de espacios de discusión y retroalimentación.
 
+Objetivo: Definiría los objetivos de aprendizaje para el proyecto o programa, identificando qué conocimientos, habilidades o comportamientos se espera que el personal de la organización adquiera durante la implementación.
+
+Diseñar el plan de aprendizaje: Crearía un plan de aprendizaje que incluye y herramientas para lograr los objetivos de aprendizaje, como capacitaciones, talleres, espacios de discusión, entre otros.
+
+Establecer fechas: Definiría fechas específicas para cada actividad de aprendizaje en función de la disponibilidad del personal y los recursos necesarios.
+
+Identificar los responsables: Designaría a los responsables de llevar a cabo cada actividad de aprendizaje y aseguraría que tengan las habilidades necesarias para hacerlo.
+
 Cronograma de actividades
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
