@@ -1,3 +1,5 @@
+![MEAL](https://user-images.githubusercontent.com/86748994/236259380-8461f699-e23d-4503-8dcd-6f1a761a57ae.jpeg)
+
 **Bienvenido a la estrategia M_E_A_L HALU bienestar humano**
 
 **¿Qué es M_E_A_L?**
