@@ -1,10 +1,11 @@
 **Bienvenido a la estrategia M_E_A_L HALU bienestar humano**
 
-**¿Qué es M_E_A_L?**
+**¿Qué es (M)_(E)_(A)_(L)?**
 
-M_E_A_L es un acrónimo que significa Monitoreo, Evaluación, Aprendizaje y Rendición de Cuentas. Que intenta dar un enfoque integral para gestionar proyectos y programas en organizaciones humanitarias y de desarrollo.
+(M)_(E)_(A)_(L) es un acrónimo que significa Monitoreo, Evaluación, Aprendizaje y Rendición de Cuentas. Que intenta dar un enfoque integral para gestionar proyectos y programas en organizaciones humanitarias y de desarrollo.
 
 ![MEAL](https://user-images.githubusercontent.com/86748994/236259380-8461f699-e23d-4503-8dcd-6f1a761a57ae.jpeg)
+
 
 El Monitoreo se refiere al proceso de recopilación de información sistemática y regular sobre el progreso, los resultados del proyecto. Esto ayuda a detectar problemas para la toma de medidas correctivas de manera oportuna.
 
