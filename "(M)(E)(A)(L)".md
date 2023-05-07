@@ -19,7 +19,7 @@ El enfoque MEAL busca garantizar que las organizaciones estén entregando cuenta
 
 [Mayor informacion Manual Esfera](https://spherestandards.org/wp-content/uploads/El-manual-Esfera-2018-ES.pdf) pag 12
 
-**¿Para que una estrategia M_E_A_L?**
+**¿Por que una estrategia M_E_A_L?**
 
 1.La implementación de un sistema MEAL permite una evaluación constante del progreso del proyecto, lo que garantiza la mejora de la calidad y eficacia del mismo. El monitoreo regular ayuda a detectar problemas y a tomar medidas correctivas de manera oportuna, lo que a su vez conduce a una mayor efectividad de los proyectos.
 
