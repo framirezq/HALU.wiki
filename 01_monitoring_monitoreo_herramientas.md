@@ -1,6 +1,10 @@
 1. Herramienta de GESTION DE PROYECTO "TOOL_MEAL"
 
-La herramienta de gestión de proyectos "TOOL_MEAL" permite centralizar toda la información relacionada de cada proyecto en un solo lugar. Esto facilita la colaboración, el seguimiento de tareas, la reserva de recursos y la gestión del tiempo. Al contar con una visión clara del estado y progreso del proyecto, se pueden identificar y abordar rápidamente posibles retrasos o desviaciones, lo que conduce a una mayor eficiencia y productividad en el equipo de proyecto.
+La herramienta de gestión de proyectos "TOOL_MEAL" permite centralizar toda la información relacionada de cada proyecto en un solo lugar. Esto facilita la colaboración, el seguimiento de tareas y la gestión del tiempo. Al contar con una visión clara del estado y progreso del proyecto, se pueden identificar y abordar rápidamente posibles retrasos o desviaciones, lo que conduce a una mayor eficiencia y productividad en el equipo de proyecto.
+
+En un archivo XLS se diseño "Tool_MEAL" pretende llevar el seguimiento de 1. actividades por resultado en un cronograma medido por un porcentaje de avance y planeación. 2. Un reporte de beneficiarios por mes, desagregado por sexo y con enfoque étnico, migratorio, y de genero. 3. Avance de indicadores que rastreara el impacto de las intervenciones. 4. reporte financiero.    
+
+<img width="748" alt="toolsm" src="https://user-images.githubusercontent.com/86748994/236703155-7c043025-10f4-4330-9ad4-05d588f483e6.png">
 
 [TOOL_MEAL.xlsx](https://github.com/framirezq/HALU/files/11415721/TOOL_MEAL.xlsx)
 
