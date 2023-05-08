@@ -1,12 +1,14 @@
-La evaluación es un proceso sistemático y objetivo que implica la recopilación y análisis de datos para comprender y medir el desempeño y el impacto de un programa, proyecto, política o intervención en particular. Su objetivo principal es determinar si se están logrando los resultados deseados y si se están utilizando los recursos de manera efectiva.
+La evaluación es un proceso sistemático y objetivo que implica la recopilación y análisis de datos para comprender y medir el desempeño y el impacto de un programa o proyecto. Su objetivo principal es determinar si se están logrando los resultados deseados y si se están utilizando los recursos de manera efectiva.
 
-La evaluación se utiliza frecuentemente en diversos campos, incluyendo el sector público, la ayuda humanitaria y el desarrollo, la educación y la salud, entre otros. Los resultados de la evaluación pueden ser utilizados para tomar decisiones informadas, mejorar el diseño y la implementación de los programas y proyectos, y para rendir cuentas a los donantes, la comunidad y otros actores relevantes.
+La evaluación puede ser realizada en diferentes momentos del ciclo de vida de un programa o proyecto, desde la planificación hasta la implementación y el cierre. Además, se pueden utilizar diferentes tipos de evaluaciones, incluyendo evaluaciones de impacto, evaluaciones de desempeño, evaluaciones de proceso, evaluaciones de resultados o After Action Review (AAR). La evaluación implica la medición del impacto de las intervenciones de un determinado proyecto. La evaluación se debe hacer de forma sistemática y objetiva; de acuerdo a lo anterior se debe recopilar y analizar datos para entender y medir los resultados y efectos del proyecto.
 
-La evaluación puede ser realizada en diferentes momentos del ciclo de vida de un programa o proyecto, desde la planificación hasta la implementación y el cierre. Además, se pueden utilizar diferentes tipos de evaluaciones, incluyendo evaluaciones de impacto, evaluaciones de desempeño, evaluaciones de proceso, evaluaciones de resultados o After Action Review (AAR).
+Objetivos específicos de la evaluación:
 
-La evaluación implica la medición del impacto de las intervenciones de un determinado proyecto. La evaluación se debe hacer de forma sistemática y objetiva; de acuerdo a lo anterior se debe recopilar y analizar datos para entender y medir los resultados y efectos del proyecto. La evaluación es esencial para la toma de decisiones basadas en evidencia en un proceso de mejora continua de las intervenciones producto de los proyectos. La evaluación permite identificar lo que funciona y lo que no funciona, y proporciona información valiosa sobre cómo se pueden mejorar.
+1. Identificar los factores que han contribuido o limitado el desarrollo de un programa o proyecto.
 
-Para llevar a cabo una evaluación efectiva, es necesario diseñar un plan de trabajo detallado que tenga en cuenta los objetivos de la evaluación, los métodos y herramientas de recopilación de datos, los roles y responsabilidades del equipo de evaluación, los plazos, los recursos necesarios y los mecanismos de rendición de cuentas.
+2. Analizar el impacto de la intervención en la comunidad, observando los cambios positivos o negativos que se han producido en las condiciones de vida de las personas afectadas, incluyendo aspectos como acceso a servicios básicos, seguridad alimentaria, salud, educación y protección.
+
+3. Identificar lecciones aprendidas y buenas prácticas, así como desafíos y áreas de mejora en la implementación del proyecto, con el objetivo de proporcionar recomendaciones concretas y prácticas para fortalecer las futuras intervenciones.
 
 Evaluaciones
 
