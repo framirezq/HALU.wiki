@@ -21,7 +21,7 @@ Un sistema de aprendizaje consiste en sacar lecciones de la experiencia previa a
 
 El taller de aprendizaje se basa en una metodología participativa que se caracteriza por la investigación, el descubrimiento y el trabajo en equipo que se distingue por la sistematización de lecciones aprendidas en distintas áreas del proyecto:
 
-*  Coordinación
+*  Dirección & Coordinación
 *  Finanzas
 *  Implementación
 *  Áreas técnicas (Salud, Wash, Seguridad Alimentaria y Medios de Vida).
