@@ -26,6 +26,6 @@ El catalogo técnico es una matriz de actividades secuenciales que permiten la r
 
 1.3.2. Archivo no justificativo = Es un repositorio virtual con limitaciones de circulación y consulta de información por perfiles. Donde se organiza toda la información contractual que permita tener actualizada la información origen de cada proyecto, como: propuesta aprobada, memorandos de entendimiento, otrosí, entre otros.     
 
-## 2. Tablero de control "B.I. para el bienestar humano"
+# 2. Tablero de control "B.I. para el bienestar humano"
 
 Un tablero de control, permite visualizar y centralizar toda la información relevante de los proyectos de la fundación en un solo lugar. Esto incluye datos financieros, cronogramas, objetivos, indicadores o cualquier otra información clave subyacente a los proyectos. Al tener acceso rápido y fácil a esta información, se agiliza la toma de decisiones y se facilita la gestión de los proyectos, en los diferentes niveles de la fundación.
