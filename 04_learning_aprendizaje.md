@@ -4,7 +4,9 @@ El aprendizaje es un proceso continuo que implica recopilar y analizar datos sob
 
 trasversal a esto es importante fomentar una cultura de aprendizaje dentro de la organización, en la que se valoren y promuevan la reflexión, el análisis crítico y la mejora continua. Esto puede lograrse a través de la capacitación y el apoyo técnico para el personal, la creación de espacios de discusión y retroalimentación.
 
-## Objetivo del aprendizaje: Definiría los objetivos de aprendizaje para el proyecto o programa, identificando qué conocimientos, habilidades o comportamientos se espera que el personal de la organización adquiera durante la implementación.
+## Objetivo del aprendizaje: 
+
+Definiría los objetivos de aprendizaje para el proyecto o programa, identificando qué conocimientos, habilidades o comportamientos se espera que el personal de la organización adquiera durante la implementación.
 
 ## Actividades
 
