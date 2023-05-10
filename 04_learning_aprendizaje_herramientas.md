@@ -1,8 +1,10 @@
 # Por organización
 
-Metodología de aprendizaje que garantice la capacitación de todos los miembros de la organización en los principales principios humanitarios y políticas de salvaguarda, PEAS, accountability entre otras áreas relevante. 
+### Se pretende realizar un cambio en la cultura organizacional de HALU a traves de un Aprendizaje significativo, que garantice la capacitación de todos los miembros de la organización en los principales principios humanitarios y políticas de salvaguarda, PEAS, accountability entre otras áreas relevante. 
 
-0. Creación de repositorio digital donde se disponga el material necesario para este fin y donde se realice una encuesta CAP de apropiacion de conocimientos. 
+## Metodología
+
+0. Creación de repositorio digital donde se disponga el material necesario para este fin y donde se realice una encuesta CAP de apropiación de conocimientos. 
 
 0.1. Se propone realizar los cursos de la plataforma AGORA de UNICEF ya que es abierta, gratuita, garantiza un mínimo de calidad técnica y expide certificaciones de culminación del curso. 
   
@@ -22,7 +24,7 @@ Metodología de aprendizaje que garantice la capacitación de todos los miembros
 
 # Por proyecto 
 
-METODOLOGÍA
+## METODOLOGÍA
 
 La metodología propone un ejercicio participativo que ofrece un espacio para que el equipo, los beneficiarios u otras partes involucradas, reflexione sobre sus experiencias a lo largo de la implementación del proyecto. Su objetivo es permitir el intercambio de conocimientos y el aprendizaje entre pares para mejorar la calidad de las intervenciones.
  
