@@ -16,7 +16,7 @@ Definiría los objetivos de aprendizaje para el proyecto o programa, identifican
 
 3. Identificar los responsables: Designaría a los responsables de llevar a cabo cada actividad de aprendizaje y aseguraría que tengan las habilidades necesarias para hacerlo.
 
-Cronograma de actividades
+### Cronograma de actividades
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
