@@ -1,16 +1,18 @@
-El aprendizaje se refiere a la capacidad de la organización para identificar y aprender de las experiencias, tanto positivas como negativas, durante la implementación de proyectos o programas, a través de las lecciones aprendidas y las buenas practicas.
+### El aprendizaje se refiere a la capacidad de la organización para identificar y aprender de las experiencias, tanto positivas como negativas, durante la implementación de proyectos o programas, a través de las lecciones aprendidas y las buenas practicas.
 
 El aprendizaje es un proceso continuo que implica recopilar y analizar datos sobre el desempeño del proyecto o programa, identificar las lecciones aprendidas y las mejores prácticas, y aplicarlas en futuras actividades para mejorar el impacto y la eficacia de la organización.
 
 trasversal a esto es importante fomentar una cultura de aprendizaje dentro de la organización, en la que se valoren y promuevan la reflexión, el análisis crítico y la mejora continua. Esto puede lograrse a través de la capacitación y el apoyo técnico para el personal, la creación de espacios de discusión y retroalimentación.
 
-Objetivo: Definiría los objetivos de aprendizaje para el proyecto o programa, identificando qué conocimientos, habilidades o comportamientos se espera que el personal de la organización adquiera durante la implementación.
+## Objetivo del aprendizaje: Definiría los objetivos de aprendizaje para el proyecto o programa, identificando qué conocimientos, habilidades o comportamientos se espera que el personal de la organización adquiera durante la implementación.
 
-Diseñar el plan de aprendizaje: Crearía un plan de aprendizaje que incluye y herramientas para lograr los objetivos de aprendizaje, como capacitaciones, talleres, espacios de discusión, entre otros.
+## Actividades
 
-Establecer fechas: Definiría fechas específicas para cada actividad de aprendizaje en función de la disponibilidad del personal y los recursos necesarios.
+1 Diseñar el plan de aprendizaje: Crearía un plan de aprendizaje que incluye y herramientas para lograr los objetivos de aprendizaje, como capacitaciones, talleres, espacios de discusión, entre otros.
 
-Identificar los responsables: Designaría a los responsables de llevar a cabo cada actividad de aprendizaje y aseguraría que tengan las habilidades necesarias para hacerlo.
+2. Establecer fechas: Definiría fechas específicas para cada actividad de aprendizaje en función de la disponibilidad del personal y los recursos necesarios.
+
+3. Identificar los responsables: Designaría a los responsables de llevar a cabo cada actividad de aprendizaje y aseguraría que tengan las habilidades necesarias para hacerlo.
 
 Cronograma de actividades
 
