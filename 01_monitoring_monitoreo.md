@@ -2,7 +2,7 @@
 
 # Objetivos del monitoreo:
 
-1. Evaluar el progreso y los resultados programas o proyectos de la organización.
+1. Determinar el progreso y los resultados programas o proyectos de la organización.
 
 2. Identificar oportunidades de mejora o buenas practicas en el proceso de implementación de proyectos o programas.
 
