@@ -1,3 +1,7 @@
+# 0. Ficha de proyecto
+
+La herramienta ficha de proyecto es el insumo base de información de cada proyecto, es diligenciado al inicio de cada proyecto y es asociado a la herramienta de gestion de proyectos  
+
 # 1. Herramienta de GESTION DE PROYECTO "TOOL_MEAL"
 
 La herramienta de gestión de proyectos "TOOL_MEAL" permite centralizar toda la información relacionada de cada proyecto en un solo lugar. Esto facilita la colaboración, el seguimiento de tareas y la gestión del tiempo. Al contar con una visión clara del estado y progreso del proyecto, se pueden identificar y abordar rápidamente posibles retrasos o desviaciones, lo que conduce a una mayor eficiencia y productividad en el equipo de proyecto.
