@@ -37,4 +37,13 @@ Mejorar la calidad de las intervenciones de los proyectos y programas de la orga
 ### 5 Comunicación y participación comunitaria.
 Establecer un plan de comunicación y participación comunitaria para asegurar la transparencia y la participación de la comunidad en todas las etapas del proyecto.
 
-### estrategia de salida 
+### 6 estrategia de salida 
+La estrategia de salida debe contemplar tres componentes 
+
+#### Participación
+La estrategia debe ser desarrollada en consulta con los socios locales, los participantes y las autoridades locales gubernamentales.
+#### Rendición de cuentas
+La estrategia debe estar alineada con los principios de la rendición de cuentas, como la transparencia, la equidad y la eficiencia.
+#### Sostenibilidad
+La estrategia debe garantizar que las comunidades son capaces de mantener los servicios y las capacidades que fueron proporcionados por la organización.
+
