@@ -12,7 +12,7 @@ Mejorar la calidad de las intervenciones de los proyectos y programas de la orga
 
 ## Actividades:
 
-*0. Gestión del riesgo: Analizar he identificar los riesgos inherentes a las acciones de la organización y corrigiendo la posibilidad de accion con daño.     
+* 0. Gestión del riesgo: Analizar he identificar los riesgos inherentes a las acciones de la organización y corrigiendo la posibilidad de accion con daño.     
 
 ### 1. Identificación y análisis de las necesidades de la comunidad.
 * 1.1 Realizar reuniones con líderes comunitarios y grupos representativos de la población para identificar las necesidades y prioridades de la comunidad Evaluación Rápida de necesidades o Evaluación MIRA.
