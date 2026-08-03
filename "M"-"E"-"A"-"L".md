@@ -1,4 +1,4 @@
-# Bienvenido a la estrategia M_E_A_L HALU bienestar humano
+# Bienvenido a la estrategia M_E_A_L
 
 
 ***
@@ -42,7 +42,7 @@ El enfoque MEAL busca garantizar que las organizaciones estén entregando cuenta
 
 ## Objetivo General 
 
-Mejorar la calidad y eficacia de los proyectos y programas de la organización HALU, mediante la implementación de un enfoque sistemático y basado en evidencias para monitorear y evaluar el progreso, aprender de los resultados y rendir cuentas ante los donantes y otros interesados.
+Mejorar la calidad y eficacia de los proyectos y/o soluciones de la organización, mediante la implementación de un enfoque sistemático y basado en evidencias para monitorear y evaluar el progreso, aprender de los resultados y rendir cuentas ante los donantes y otros interesados.
 
 ## Objetivos Especifico 
 
